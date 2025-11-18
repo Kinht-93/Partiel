@@ -1,1 +1,1 @@
-Guide officiel version feature
+Guide version main officielle
