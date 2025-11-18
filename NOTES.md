@@ -1,2 +1,4 @@
-Notes générales du projet
-Section importante
+# Notes du projet
+
+## Configuration
+Version main: config standard
